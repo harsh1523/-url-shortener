@@ -2,7 +2,7 @@ from sqlalchemy import Column
 from sqlalchemy import Integer
 from sqlalchemy import String
 
-from app.core.database import Base
+from app.db.database import Base
 
 class URL(Base):
     __tablename__ = "urls"
